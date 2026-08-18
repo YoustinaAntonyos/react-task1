@@ -1,0 +1,36 @@
+.join-section {
+    color: #fff
+}
+
+.subscribe-card {
+    background: #161616;
+    max-width: 750px;
+    border-radius: 28px;
+    border: 1px solid rgba(255, 255, 255, 0.08)
+}
+
+.subscribe-card .icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 14px;
+    background: linear-gradient(90deg, #ff7a00, #ff5a00);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center
+}
+
+.input-news {
+    background: #0f0f0f;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    color: #ddd
+}
+
+.btn-gradient {
+    background: linear-gradient(90deg, #ff7a00, #ff5a00);
+    border: none;
+    color: #fff
+}
+.form-control{
+    color: #ddd;
+    background-color: #0f0f0f;
+}

@@ -1,0 +1,37 @@
+.details-section {
+    background: transparent;
+}
+
+.details-card {
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    color: #fff;
+}
+
+.details-card .icon {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.text-orange {
+    color: #ff7a1a !important
+}
+
+.details-card .number {
+    color: #ff7a1a;
+    font-weight: 700
+}
+
+.details-card .label {
+    opacity: 0.9
+}
+.display-1{
+    font-size: 60px;
+}

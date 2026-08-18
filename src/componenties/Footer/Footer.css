@@ -1,0 +1,58 @@
+.site-footer {
+    font-family: 'Tajawal', sans-serif;
+    background: #050505;
+    border-top: #161616 solid 1px;
+}
+
+.site-footer .logo-badge {
+    background: linear-gradient(180deg, #ff7a00, #ff5a00);
+    color: #fff;
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.site-footer .text-orange {
+    color: #ff8a2b;
+}
+
+.site-footer .btn-gradient {
+    background: linear-gradient(90deg, #ff7a00, #ff5a00);
+    border: none;
+    color: #fff;
+    padding: 0.6rem 1.6rem;
+    border-radius: 40px;
+}
+
+.site-footer .input-news {
+    background: #0f0f0f;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    color: #ddd;
+    border-radius: 10px;
+    padding: 0.6rem 0.9rem;
+}
+
+.site-footer .btn-circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    color: #ddd;
+}
+
+.site-footer .btn-circle i {
+    font-size: 1.05rem;
+}
+
+.site-footer .small {
+    font-size: 0.9rem;
+}
